@@ -1,0 +1,21 @@
+﻿public_id,sample_source,lab_online,treatment_arm,score_frame,score_feedback,age_band,gender_grouped,education_grouped,occupation_grouped,session_duration_band_min,record_status
+PRG-DEMO-001,Prague,lab,C1,gain,displayed,18-21,Woman,Upper-secondary / post-secondary,Student,45-59,synthetic_demo
+PRG-DEMO-002,Prague,lab,C1,gain,displayed,22-24,Man,Bachelor or equivalent,Student,45-59,synthetic_demo
+PRG-DEMO-003,Prague,lab,C1,gain,displayed,22-24,Woman,Bachelor or equivalent,Student,60-74,synthetic_demo
+PRG-DEMO-004,Prague,lab,C1,gain,displayed,25-29,Man,Master or higher,Employed / other,60-74,synthetic_demo
+PRG-DEMO-005,Prague,lab,C1,gain,displayed,22-24,Other / not stated,Bachelor or equivalent,Student,45-59,synthetic_demo
+PRG-DEMO-006,Prague,lab,C2,gain,hidden,18-21,Man,Upper-secondary / post-secondary,Student,45-59,synthetic_demo
+PRG-DEMO-007,Prague,lab,C2,gain,hidden,22-24,Woman,Bachelor or equivalent,Student,60-74,synthetic_demo
+PRG-DEMO-008,Prague,lab,C2,gain,hidden,22-24,Man,Bachelor or equivalent,Student,45-59,synthetic_demo
+PRG-DEMO-009,Prague,lab,C2,gain,hidden,25-29,Woman,Master or higher,Employed / other,60-74,synthetic_demo
+PRG-DEMO-010,Prague,lab,C2,gain,hidden,30+,Man,Master or higher,Employed / other,75+,synthetic_demo
+PRG-DEMO-011,Prague,lab,C3,loss,displayed,18-21,Woman,Upper-secondary / post-secondary,Student,45-59,synthetic_demo
+PRG-DEMO-012,Prague,lab,C3,loss,displayed,22-24,Man,Bachelor or equivalent,Student,60-74,synthetic_demo
+PRG-DEMO-013,Prague,lab,C3,loss,displayed,22-24,Woman,Bachelor or equivalent,Student,45-59,synthetic_demo
+PRG-DEMO-014,Prague,lab,C3,loss,displayed,25-29,Man,Master or higher,Employed / other,60-74,synthetic_demo
+PRG-DEMO-015,Prague,lab,C3,loss,displayed,22-24,Other / not stated,Bachelor or equivalent,Student,45-59,synthetic_demo
+PRG-DEMO-016,Prague,lab,C4,loss,hidden,18-21,Man,Upper-secondary / post-secondary,Student,45-59,synthetic_demo
+PRG-DEMO-017,Prague,lab,C4,loss,hidden,22-24,Woman,Bachelor or equivalent,Student,60-74,synthetic_demo
+PRG-DEMO-018,Prague,lab,C4,loss,hidden,22-24,Man,Bachelor or equivalent,Student,45-59,synthetic_demo
+PRG-DEMO-019,Prague,lab,C4,loss,hidden,25-29,Woman,Master or higher,Employed / other,60-74,synthetic_demo
+PRG-DEMO-020,Prague,lab,C4,loss,hidden,30+,Man,Master or higher,Employed / other,75+,synthetic_demo
